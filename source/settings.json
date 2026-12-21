@@ -1,6 +1,6 @@
 {
   "name": "Luna",
-  "version": "2.21.7",
+  "version": "2.21.8",
   "images": [
     {
       "variable": "welcome_image",
@@ -2200,7 +2200,7 @@
     "title_font_size": "42px",
     "title_font_weight": "normal",
     "title_text_transform": "uppercase",
-    "title_color": "{{ store_name_text_color }}",
+    "title_color": "{{ shop_name_text_color }}",
     "secondary_font": "{{ secondary_font }}",
     "secondary_font_size": "15px",
     "content_border_radius": "0",
