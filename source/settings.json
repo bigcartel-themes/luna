@@ -1640,12 +1640,12 @@
     },
     {
       "variable": "navigation_subscribe_tr_text",
-      "label": "'Subscribe'",
+      "label": "'Memberships'",
       "section": "translations",
       "sub_section": "navigation",
       "type": "text",
-      "default": "Subscribe",
-      "description": "Text for links to your Subscribe page if you are using the <a href='/account/payment-options'>Subscriptions Beta</a> feature",
+      "default": "Memberships",
+      "description": "Text for links to your Memberships page if you are using the <a href='/memberships'>Memberships</a> feature",
       "requires": [ "translation_mode eq manual" ]
     },
     {
@@ -2219,7 +2219,7 @@
     "title_font_size": "42px",
     "title_font_weight": "normal",
     "title_text_transform": "uppercase",
-    "title_color": "{{ store_name_text_color }}",
+    "title_color": "{{ shop_name_text_color }}",
     "secondary_font": "{{ secondary_font }}",
     "secondary_font_size": "15px",
     "content_border_radius": "0",
